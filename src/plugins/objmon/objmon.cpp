@@ -149,7 +149,7 @@ static event_response_t cb(drakvuf_t drakvuf, drakvuf_trap_info_t *info) {
 
     vmi_read_8(vmi, &ctx, &index);
 
-    if(index < WIN7_TYPEINDEX_LAST)
+    if(index <= WIN7_TYPEINDEX_LAST)
     {
         switch(o->format) {
         case OUTPUT_CSV:
